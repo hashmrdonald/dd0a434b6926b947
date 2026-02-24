@@ -1,0 +1,468 @@
+[Script Info]
+Title: English (US)
+Original Script: happinet  [http://www.crunchyroll.com/user/happinet]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0020,0020,0018,0
+Style: Main - Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,2,2,0020,0020,0018,0
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,0
+Style: Main - Top + Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,0
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0018,1
+Style: Flashback - Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,2,2,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,1
+Style: Flashback - Top + Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.93,0:00:02.67,Main - Italics,Sugishita,0000,0000,0000,,Okay, that was good.
+Dialogue: 0,0:00:02.67,0:00:05.32,Main - Italics,Sugishita,0000,0000,0000,,That's it for today's recording.
+Dialogue: 0,0:00:05.32,0:00:06.94,Main - Italics,Sugishita,0000,0000,0000,,Good work, everyone.
+Dialogue: 0,0:00:06.94,0:00:08.88,Main,All,0000,0000,0000,,Good work, everyone!
+Dialogue: 0,0:00:16.48,0:00:17.41,Main,Ono,0000,0000,0000,,Good work.
+Dialogue: 0,0:00:17.41,0:00:18.52,Main,Mori,0000,0000,0000,,Good work to you.
+Dialogue: 0,0:00:18.52,0:00:20.06,Main,Both,0000,0000,0000,,Good work to you, too.
+Dialogue: 0,0:00:21.26,0:00:23.10,Main,Hoshizora,0000,0000,0000,,Nice job today.
+Dialogue: 0,0:00:23.10,0:00:24.24,Main,Yumiko,0000,0000,0000,,Hoshizora-san.
+Dialogue: 0,0:00:24.24,0:00:27.73,Main,Yumiko,0000,0000,0000,,Was I... really okay in that last scene?
+Dialogue: 0,0:00:27.73,0:00:30.12,Main,Hoshizora,0000,0000,0000,,Yeah, I think it was good.
+Dialogue: 0,0:00:30.43,0:00:33.84,Main,Fujimoto,0000,0000,0000,,You got a pass, so it must have been fine.
+Dialogue: 0,0:00:33.84,0:00:34.75,Main,Yumiko,0000,0000,0000,,Right...
+Dialogue: 0,0:00:34.76,0:00:41.47,Main,Sign,0000,0000,0000,,{\fnArial\fs10\b1\shad0\c&H09260E&\3c&HB3B789&\4c&H2B5E3F&\frz339.4\frx338\fry340\pos(275.2,296.4)}Illusionary Mecha Soldier Phantom\N{\fs8}Episode 15
+Dialogue: 1,0:00:36.91,0:00:39.60,Main - Italics,Yumiko(m),0000,0000,0000,,I still keep having to do lots of retakes,
+Dialogue: 1,0:00:39.60,0:00:41.47,Main - Italics,Yumiko(m),0000,0000,0000,,although I'm managing to keep up.
+Dialogue: 0,0:00:42.13,0:00:43.05,Main - Italics,Yumiko(m),0000,0000,0000,,But even so...
+Dialogue: 0,0:00:59.95,0:01:06.62,Main,Sign,0000,0000,0000,,{\fad(1,937)\fs20\fnTimes New Roman\an6\bord0\shad0\c&H3E4846&\frx90\t(28,1529,\frx0)\blur0.1\t(5783,6701,\blur2)\pos(303.5,44.5)}The Many Sides of\NVoice Actor Radio
+Dialogue: 1,0:00:59.95,0:01:06.62,Main,Sign,0000,0000,0000,,{\fad(1,937)\fs20\fnTimes New Roman\an6\bord0\shad0\c&H9DCD6B&\frx90\t(28,1529,\frx0)\blur0.1\t(5783,6701,\blur2)\pos(303.5,44.5)\clip(m 310 30 l 160 30 160 20 309 20 310 68 160 68 160 59 310 59)}The Many Sides of\N{\c&H9987E9&}Voice Actor Radio
+Dialogue: 0,0:02:14.48,0:02:19.49,Main,Sign,0000,0000,0000,,{\fad(480,480)\an3\fnArial Black\bord1\fs16\shad2\c&HFAFBF7&\3c&H1D1C18&\pos(608.571,315)\4c&H1D1C18&}#10 Yuhi and Yasumi and Mekuru and Otome
+Dialogue: 0,0:02:17.19,0:02:19.95,Main,Sign,0000,0000,0000,,{\fnArial\fs12\b1\shad0\fax.2\bord0\c&H362774&\move(336.8,-132.4,336.8,52.4)\frz355.9}Otonuma {\c&H2A2223&}Three-Show Joint Event
+Dialogue: 0,0:02:17.19,0:02:19.95,Main,Sign,0000,0000,0000,,{\an8\fs12\fax.1\shad0\fnArial Black\c&H845E94&\3c&HC5AAB0&\4c&HA2C6C0&\frz357.4\move(340.8,-100.6,340.8,87.6)}Yuhi {\c&H243F4A&}& {\c&H4B6C9F&}Yasumi{\c&H243F4A&}'s {\c&H7F6A79&}High School {\c&H857F45&}Radio!
+Dialogue: 0,0:02:17.19,0:02:19.95,Main,Sign,0000,0000,0000,,{\an8\fs10\fax.1\shad0\fnArial Black\c&H845E94&\3c&HC5AAB0&\4c&HA2C6C0&\frz358.8\move(274.4,-50,274.4,130)}Sakuranamiki Otome's\N{\c&H2A2223&}It's Almost Like\N a Cherry Blossom Viewing
+Dialogue: 0,0:02:17.19,0:02:19.95,Main,Sign,0000,0000,0000,,{\an8\fs10\fax.1\shad0\fnArial Black\c&HC4A7A9&\3c&H2A2223&\4c&HA2C6C0&\frz358.8\move(420,-40,420.4,140)}Yubisaki Mekuru's\NMerry-Go-Round
+Dialogue: 0,0:02:31.65,0:02:33.39,Main,Wakana,0000,0000,0000,,This is the place, right?
+Dialogue: 0,0:02:33.39,0:02:37.53,Main,Wakana,0000,0000,0000,,Yumiko and Watanabe-chan sure \Ngot themselves a huge venue...
+Dialogue: 0,0:02:37.99,0:02:40.82,Main,Otome,0000,0000,0000,,Hello, everyone!
+Dialogue: 0,0:02:40.82,0:02:42.52,Main - Top,All,0000,0000,0000,,Hello!
+Dialogue: 0,0:02:41.59,0:02:43.71,Main,Otome,0000,0000,0000,,I'm Sakuranamiki Otome,
+Dialogue: 0,0:02:43.71,0:02:48.24,Main,Otome,0000,0000,0000,,the host of {\i1}Sakuranamiki Otome's\N It's Almost Like a Cherry Blossom Viewing{\i0}.
+Dialogue: 0,0:02:48.60,0:02:49.90,Main,Fans,0000,0000,0000,,Sakura-chan!
+Dialogue: 0,0:02:49.90,0:02:50.79,Main,Fans,0000,0000,0000,,She's so cute!
+Dialogue: 0,0:02:50.79,0:02:51.90,Main,Mekuru,0000,0000,0000,,Hi, everyone!
+Dialogue: 0,0:02:51.90,0:02:54.01,Main,Mekuru,0000,0000,0000,,Round and round we go!
+Dialogue: 0,0:02:54.01,0:02:56.18,Main - Top,All,0000,0000,0000,,Round and round!
+Dialogue: 0,0:02:55.68,0:03:01.81,Main,Mekuru,0000,0000,0000,,I'm Yubisaki Mekuru, the host of \N{\i1}Yubisaki Mekuru's Merry-Go-Round{\i0}!
+Dialogue: 0,0:03:01.81,0:03:02.50,Main,Fans,0000,0000,0000,,Mekurun!
+Dialogue: 0,0:03:02.50,0:03:04.06,Main,Fans,0000,0000,0000,,She's adorable!
+Dialogue: 0,0:03:04.06,0:03:05.22,Main,Yasumi,0000,0000,0000,,Hello!
+Dialogue: 0,0:03:05.22,0:03:10.49,Main,Yasumi,0000,0000,0000,,I'm Utatane Yasumi, one host of\N{\i1}Yuhi and Yasumi's High School Radio{\i0}.
+Dialogue: 0,0:03:10.49,0:03:16.25,Main,Yuhi,0000,0000,0000,,And I'm Yugure Yuhi, the other host\Nof {\i1}Yuhi and Yasumi's High-School Radio{\i0}.
+Dialogue: 0,0:03:16.65,0:03:18.02,Main,Fans,0000,0000,0000,,Yuhime!
+Dialogue: 0,0:03:18.02,0:03:19.55,Main,Fans,0000,0000,0000,,Yasu-Yasu!
+Dialogue: 0,0:03:20.62,0:03:23.01,Main - Italics,Wakana,0000,0000,0000,,Both of them are amazing.
+Dialogue: 0,0:03:23.01,0:03:26.66,Main,Yasumi,0000,0000,0000,,Hey, don't stop cheering so obviously!
+Dialogue: 0,0:03:26.66,0:03:31.12,Main,Yasumi,0000,0000,0000,,What, did everyone who was cheering \Nfor Otome-neesan go home already?
+Dialogue: 0,0:03:31.12,0:03:34.14,Main,Yasumi,0000,0000,0000,,Ever hear of being considerate?
+Dialogue: 0,0:03:34.54,0:03:35.92,Main,Fans,0000,0000,0000,,Yasu-Yasu!
+Dialogue: 0,0:03:35.92,0:03:37.43,Main,Fans,0000,0000,0000,,So cute!
+Dialogue: 0,0:03:37.43,0:03:39.11,Main,Yasumi,0000,0000,0000,,Thank you, thank you.
+Dialogue: 0,0:03:39.11,0:03:40.27,Main,Yasumi,0000,0000,0000,,I knew you could do it.
+Dialogue: 0,0:03:40.27,0:03:42.10,Main,Mekuru,0000,0000,0000,,Yasumi-chan,
+Dialogue: 0,0:03:42.10,0:03:45.61,Main,Mekuru,0000,0000,0000,,please don't bully our audience \Ninto cheering for you.
+Dialogue: 0,0:03:46.47,0:03:50.61,Main,Mekuru,0000,0000,0000,,Anyway, let me explain what \Ntoday's event is all about.
+Dialogue: 0,0:03:50.61,0:03:55.25,Main,Mekuru,0000,0000,0000,,Our three shows will be going\Nhead-to-head in the form of various games.
+Dialogue: 0,0:03:55.25,0:03:58.27,Main,Mekuru,0000,0000,0000,,We'll be earning points for each one,
+Dialogue: 0,0:03:58.27,0:04:01.01,Main,Mekuru,0000,0000,0000,,and our final scores will \Ndetermine our rankings.
+Dialogue: 0,0:04:01.24,0:04:05.50,Main,Mekuru,0000,0000,0000,,The show with the most points will get...
+Dialogue: 0,0:04:05.87,0:04:08.33,Main,Mekuru,0000,0000,0000,,a luxurious prize!
+Dialogue: 0,0:04:08.33,0:04:09.88,Main,Mekuru,0000,0000,0000,,And that prize is...
+Dialogue: 0,0:04:09.89,0:04:14.23,Main,Sign,0000,0000,0000,,{\fad(150,1)\an8\fnTimes New Roman\b1\fs20\shad0\c&H6592A1&\3c&HD5FFFC&}100,000 yen gift certificate for the high-class yakiniku restaurant, Jujuen!
+Dialogue: 0,0:04:10.50,0:04:14.23,Main,Sign,0000,0000,0000,,a 100,000 yen Jujuen gift certificate!
+Dialogue: 0,0:04:18.81,0:04:20.36,Flashback,Yumiko,0000,0000,0000,,Mekuru-chan!
+Dialogue: 0,0:04:20.71,0:04:22.53,Flashback,Yumiko,0000,0000,0000,,Just who I wanted to see!
+Dialogue: 0,0:04:22.53,0:04:23.78,Flashback,Mekuru,0000,0000,0000,,Stop it, stop it!
+Dialogue: 0,0:04:23.78,0:04:25.06,Flashback,Mekuru,0000,0000,0000,,Don't act friendly with me!
+Dialogue: 0,0:04:25.06,0:04:26.40,Flashback,Mekuru,0000,0000,0000,,Don't get close to me!
+Dialogue: 0,0:04:26.40,0:04:28.60,Flashback,Yumiko,0000,0000,0000,,What's gotten into you, Mekuru-chan?
+Dialogue: 0,0:04:28.60,0:04:30.40,Flashback,Yumiko,0000,0000,0000,,You're being so cold.
+Dialogue: 0,0:04:30.40,0:04:32.10,Flashback,Yumiko,0000,0000,0000,,You don't have to hate me that much.
+Dialogue: 0,0:04:32.10,0:04:32.96,Flashback,Mekuru,0000,0000,0000,,Shut up!
+Dialogue: 0,0:04:32.96,0:04:34.70,Flashback,Mekuru,0000,0000,0000,,And don't call me "Mekuru-chan"!
+Dialogue: 0,0:04:34.70,0:04:37.17,Flashback,Mekuru,0000,0000,0000,,I do {\i1}not{\i0} like you!
+Dialogue: 0,0:04:37.17,0:04:39.78,Flashback,Mekuru,0000,0000,0000,,I haven't forgiven you or Yugure,
+Dialogue: 0,0:04:39.78,0:04:41.67,Flashback,Mekuru,0000,0000,0000,,and I'm still mad.
+Dialogue: 0,0:04:41.67,0:04:42.85,Flashback,Yumiko,0000,0000,0000,,Huh?
+Dialogue: 0,0:04:42.85,0:04:46.04,Flashback,Yumiko,0000,0000,0000,,Even though you came to save us the day
+Dialogue: 0,0:04:46.04,0:04:48.31,Flashback,Yumiko,0000,0000,0000,,we put our careers on the line?
+Dialogue: 0,0:04:49.04,0:04:50.60,Flashback,Mekuru,0000,0000,0000,,That was...
+Dialogue: 0,0:04:51.06,0:04:53.43,Flashback,Mekuru,0000,0000,0000,,We don't need to talk about that!
+Dialogue: 0,0:04:53.43,0:04:54.41,Flashback,Mekuru,0000,0000,0000,,Forget it.
+Dialogue: 0,0:04:54.41,0:04:55.73,Flashback,Mekuru,0000,0000,0000,,Just drop it!
+Dialogue: 0,0:04:55.73,0:04:57.26,Flashback,Yumiko,0000,0000,0000,,Oh, you!
+Dialogue: 0,0:04:57.26,0:04:59.56,Flashback,Yumiko,0000,0000,0000,,You must really love me big-time.
+Dialogue: 0,0:05:03.46,0:05:05.30,Flashback,Mekuru,0000,0000,0000,,Not so loud!
+Dialogue: 0,0:05:05.30,0:05:07.37,Flashback,Mekuru,0000,0000,0000,,Just stay away from me going forward!
+Dialogue: 0,0:05:07.37,0:05:10.20,Flashback,Yumiko,0000,0000,0000,,Why do you have to act like this?
+Dialogue: 0,0:05:10.20,0:05:12.82,Flashback,Yumiko,0000,0000,0000,,I want to thank you for what you did for us.
+Dialogue: 0,0:05:12.82,0:05:14.38,Flashback,Yumiko,0000,0000,0000,,We should go grab a bite sometime.
+Dialogue: 0,0:05:14.38,0:05:16.66,Flashback,Mekuru,0000,0000,0000,,What are you, a pickup artist?
+Dialogue: 0,0:05:16.66,0:05:18.09,Flashback,Mekuru,0000,0000,0000,,Like I said before,
+Dialogue: 0,0:05:18.09,0:05:21.24,Flashback,Mekuru,0000,0000,0000,,I have no intention of making friends\Nwith other voice actresses.
+Dialogue: 0,0:05:22.43,0:05:24.13,Flashback,Chika,0000,0000,0000,,What's going on here?
+Dialogue: 0,0:05:25.35,0:05:27.69,Flashback,Yumiko,0000,0000,0000,,What do you think?
+Dialogue: 0,0:05:28.81,0:05:30.42,Flashback,Yumiko,0000,0000,0000,,You're right.
+Dialogue: 0,0:05:30.42,0:05:32.34,Flashback,Yumiko,0000,0000,0000,,We shouldn't be getting buddy-buddy.
+Dialogue: 0,0:05:32.34,0:05:35.14,Flashback,Yumiko,0000,0000,0000,,Because today, we are competing as enemies.
+Dialogue: 0,0:05:35.14,0:05:36.94,Flashback,Yumiko,0000,0000,0000,,Right, Watanabe?
+Dialogue: 0,0:05:36.94,0:05:37.65,Flashback,Chika,0000,0000,0000,,That's right.
+Dialogue: 0,0:05:37.96,0:05:41.15,Flashback,Chika,0000,0000,0000,,Yasu and I are aiming to win this thing,
+Dialogue: 0,0:05:41.15,0:05:43.53,Flashback,Chika,0000,0000,0000,,so we'll be going all-out, no holds barred.
+Dialogue: 0,0:05:43.53,0:05:44.68,Flashback,Mekuru,0000,0000,0000,,What?
+Dialogue: 0,0:05:44.68,0:05:46.90,Flashback,Mekuru,0000,0000,0000,,What are you all fired up for?
+Dialogue: 0,0:05:46.90,0:05:50.62,Flashback,Yumiko,0000,0000,0000,,Have you heard what the prize is?
+Dialogue: 0,0:05:50.62,0:05:53.44,Flashback,Mekuru,0000,0000,0000,,Yeah, I have.
+Dialogue: 0,0:05:53.44,0:05:55.74,Flashback,Chika,0000,0000,0000,,Well, we want it.
+Dialogue: 0,0:05:55.74,0:05:57.97,Flashback,Chika,0000,0000,0000,,This goes against every fiber of my being,
+Dialogue: 0,0:05:57.97,0:06:00.74,Flashback,Chika,0000,0000,0000,,but just this once,\N I will cooperate with Yasu.
+Dialogue: 0,0:06:01.10,0:06:02.45,Flashback,Mekuru,0000,0000,0000,,Oh?
+Dialogue: 0,0:06:02.45,0:06:07.10,Flashback,Mekuru,0000,0000,0000,,Initially, I didn't really care how this went\Ndown so long as the event goes well,
+Dialogue: 0,0:06:07.10,0:06:12.25,Flashback,Mekuru,0000,0000,0000,,but seeing you two so invested in it \Nmakes me want to stop you from winning.
+Dialogue: 0,0:06:14.34,0:06:15.39,Flashback,Otome,0000,0000,0000,,Good morning!
+Dialogue: 0,0:06:15.72,0:06:17.34,Flashback,Otome,0000,0000,0000,,Looking forward to today!
+Dialogue: 0,0:06:17.63,0:06:21.55,Flashback,Mekuru,0000,0000,0000,,I am too, Sakuranamiki-san!
+Dialogue: 0,0:06:21.85,0:06:25.14,Main,Otome,0000,0000,0000,,Oh, Jujuen is amazing!
+Dialogue: 0,0:06:25.82,0:06:27.55,Main,Yasumi,0000,0000,0000,,I really want that.
+Dialogue: 0,0:06:27.55,0:06:28.98,Main,Yasumi,0000,0000,0000,,It will be ours!
+Dialogue: 0,0:06:28.98,0:06:30.09,Main,Chika,0000,0000,0000,,It shall.
+Dialogue: 0,0:06:30.09,0:06:31.77,Main,Chika,0000,0000,0000,,We're going to get it.
+Dialogue: 0,0:06:31.77,0:06:33.31,Main,Mekuru,0000,0000,0000,,Erm...
+Dialogue: 0,0:06:33.31,0:06:37.00,Main,Mekuru,0000,0000,0000,,Looks like {\i1}High School Radio{\i0} is all fired up.
+Dialogue: 0,0:06:38.20,0:06:40.96,Main,Mekuru,0000,0000,0000,,Well then, let's get this show on the road!
+Dialogue: 0,0:06:40.96,0:06:46.71,Main,Sign,0000,0000,0000,,{\fad(140,1)\fnImpact\shad0\bord1\frz358.6\pos(319.2,75.6)\c&H50808F&\3c&HC8F9FC&}"{\c&H66FFFA&\3c&H50808F&}Lub-dub! {\c&HD9FCFE&}Operation Confess {\c&H50808F&\3c&HC8F9FC&}Your Feelings"
+Dialogue: 0,0:06:41.31,0:06:42.97,Main,Mekuru,0000,0000,0000,,Our first challenge is...
+Dialogue: 0,0:06:42.97,0:06:47.24,Main,Mekuru,0000,0000,0000,,"Lub-dub! Operation Confess Your Feelings!"
+Dialogue: 0,0:06:50.74,0:06:52.39,Main,Otome,0000,0000,0000,,U-Um...
+Dialogue: 0,0:06:52.39,0:06:56.41,Main,Otome,0000,0000,0000,,I'm n-not very good at things like this.
+Dialogue: 0,0:06:56.41,0:06:58.99,Main,Otome,0000,0000,0000,,Please don't expect much from me...
+Dialogue: 0,0:06:59.30,0:07:00.95,Main,Mekuru,0000,0000,0000,,Take it away!
+Dialogue: 0,0:07:00.95,0:07:09.40,Main,Otome,0000,0000,0000,,"Th-This is the first time I've \Nf-fallen for someone this hard...
+Dialogue: 0,0:07:09.40,0:07:11.71,Main,Otome,0000,0000,0000,,I l-love you!
+Dialogue: 0,0:07:11.71,0:07:14.17,Main,Otome,0000,0000,0000,,Please, I want to be your girlfriend!"
+Dialogue: 0,0:07:16.30,0:07:18.87,Main,Otome,0000,0000,0000,,I... I'm so embarrassed!
+Dialogue: 0,0:07:18.87,0:07:21.72,Main,Otome,0000,0000,0000,,I'm sorry! I really can't do this!
+Dialogue: 0,0:07:21.72,0:07:23.74,Main,Otome,0000,0000,0000,,O-Oh, jeez! Oh, gosh!
+Dialogue: 0,0:07:24.09,0:07:27.27,Main,Mekuru,0000,0000,0000,,Now, I need everyone who thought\Nthat was a good confession
+Dialogue: 0,0:07:27.27,0:07:28.89,Main,Mekuru,0000,0000,0000,,to give a big round of applause!
+Dialogue: 0,0:07:34.88,0:07:40.11,Main,Mekuru,0000,0000,0000,,"Senpai, how do you see me?
+Dialogue: 0,0:07:38.28,0:07:42.63,Main - Top,Yasumi,0000,0000,0000,,Onee-chan, we can't do this one together,
+Dialogue: 0,0:07:40.54,0:07:46.47,Main,Mekuru,0000,0000,0000,,Me? Well, I... \NWhat do you think? I love you."
+Dialogue: 0,0:07:42.63,0:07:44.35,Main - Top,Yasumi,0000,0000,0000,,so could you handle it?
+Dialogue: 0,0:07:44.35,0:07:46.78,Main - Top,Chika,0000,0000,0000,,I don't mind, but why?
+Dialogue: 0,0:07:46.78,0:07:50.99,Main,Yasumi,0000,0000,0000,,Mekuru and I have the same style,
+Dialogue: 0,0:07:50.99,0:07:53.47,Main,Yasumi,0000,0000,0000,,so instead of settling for a so-so score,
+Dialogue: 0,0:07:53.47,0:07:57.10,Main,Yasumi,0000,0000,0000,,I think we stand a better chance\Nof hitting it big with you.
+Dialogue: 0,0:08:01.19,0:08:07.45,Main,Chika,0000,0000,0000,,"But you... hea... am... see,
+Dialogue: 0,0:08:08.33,0:08:11.97,Main,Chika,0000,0000,0000,,please... me."
+Dialogue: 0,0:08:14.75,0:08:18.03,Main,Yasumi,0000,0000,0000,,Hold up. We barely heard anything!
+Dialogue: 0,0:08:18.03,0:08:20.90,Main,Chika,0000,0000,0000,,Because I had no idea it \Nwould be this embarrassing!
+Dialogue: 0,0:08:20.90,0:08:24.87,Main,Chika,0000,0000,0000,,I can't believe you pushed me \Ninto something so cringey!
+Dialogue: 0,0:08:24.87,0:08:27.85,Main,Yasumi,0000,0000,0000,,Oh, my god. You're literally \Ngetting zero applause.
+Dialogue: 0,0:08:27.85,0:08:29.52,Main,Chika,0000,0000,0000,,Zip it already!
+Dialogue: 0,0:08:29.52,0:08:31.80,Main,Chika,0000,0000,0000,,Why didn't you just do it yourself?
+Dialogue: 0,0:08:31.80,0:08:34.74,Main,Yasumi,0000,0000,0000,,If I'd known you'd fail so hard,\N I would have.
+Dialogue: 0,0:08:34.74,0:08:36.77,Main,Yasumi,0000,0000,0000,,I thought it was great, though.
+Dialogue: 0,0:08:36.77,0:08:37.86,Main,Chika,0000,0000,0000,,There it is.
+Dialogue: 0,0:08:37.86,0:08:40.64,Main,Chika,0000,0000,0000,,I really hate that side of you!
+Dialogue: 0,0:08:39.43,0:08:41.61,Main - Top,Mekuru,0000,0000,0000,,All right, you two.
+Dialogue: 0,0:08:41.61,0:08:42.65,Main,Mekuru,0000,0000,0000,,We're moving on!
+Dialogue: 0,0:08:43.08,0:08:44.26,Main,Mekuru,0000,0000,0000,,Wait a sec.
+Dialogue: 0,0:08:44.26,0:08:47.34,Main,Mekuru,0000,0000,0000,,{\i1}High School Radio{\i0}, you wanted \Nto win this thing, right?
+Dialogue: 0,0:08:47.34,0:08:48.61,Main,Mekuru,0000,0000,0000,,Are you guys okay?
+Dialogue: 0,0:08:49.13,0:08:51.59,Main,Sign,0000,0000,0000,,{\fnTimes New Roman\b1\fay-.13\shad0\fs20\bord0\c&H50808F&\move(395.2,201.2,315.2,201.2)}Who's the master artist?!\N\N\NDrawing from a Vague Memory Championship
+Dialogue: 0,0:08:51.88,0:08:59.19,Main - Italics,song,0000,0000,0000,,Winter is over, and my incomplete \Nheart is coming around again
+Dialogue: 0,0:08:59.19,0:09:07.48,Main - Italics,Song,0000,0000,0000,,If you always look down and lie and rush, \Nyou won't see the answer
+Dialogue: 0,0:08:59.56,0:09:02.22,Main,Sign,0000,0000,0000,,{\move(232.8,110,122.8,110)\fnTimes New Roman\b1\shad0\bord0\c&H50808F&}Midwinter GI
+Dialogue: 0,0:08:59.56,0:09:02.22,Main,Sign,0000,0000,0000,,{\fnArial Black\b1\shad0\bord0\fs36\c&H4A707E&\move(444.8,206.8,334.8,206.8)\frz353.7}Sauce Derby!
+Dialogue: 0,0:09:02.22,0:09:05.64,Main,Sign,0000,0000,0000,,{\fnArial Black\shad0\bord0\fs36\c&H618099&\pos(145.6,57.2)}O
+Dialogue: 0,0:09:02.22,0:09:05.64,Main,Sign,0000,0000,0000,,{\fnArial Black\shad0\bord0\fs36\c&H618099&\pos(263.2,58.8)}ME
+Dialogue: 0,0:09:02.22,0:09:05.64,Main,Sign,0000,0000,0000,,{\fnArial Black\shad0\bord0\fs36\c&H618099&\pos(388.8,58.8)}YU
+Dialogue: 0,0:09:02.22,0:09:05.64,Main,Sign,0000,0000,0000,,{\fnArial Black\shad0\bord0\fs36\c&H618099&\pos(511.2,60.4)}YA
+Dialogue: 0,0:09:05.64,0:09:07.48,Main,Sign,0000,0000,0000,,{\fnArial\shad0\bord0\fs20\c&H4A707E&\fay-.25\pos(246.4,130)}2-on-2 to overthrow the favorites!\N{\fs36\fnArial Black}DODGEBALL BATTLE
+Dialogue: 0,0:09:07.48,0:09:14.99,Main - Italics,Song,0000,0000,0000,,That's what you taught me\NOne day it will be sakura colored
+Dialogue: 0,0:09:14.99,0:09:18.53,Main - Italics,Song,0000,0000,0000,,Since then, from then on...
+Dialogue: 0,0:09:18.53,0:09:21.84,Main - Italics,Song,0000,0000,0000,,We became the wind
+Dialogue: 0,0:09:21.84,0:09:24.95,Main - Italics,Song,0000,0000,0000,,It's not just whimsical
+Dialogue: 0,0:09:24.95,0:09:28.41,Main - Italics,Song,0000,0000,0000,,It's actually a special color
+Dialogue: 0,0:09:28.41,0:09:30.70,Main - Italics,Song,0000,0000,0000,,Since then, from then on...
+Dialogue: 0,0:09:30.70,0:09:35.02,Main - Italics,Song,0000,0000,0000,,On this canvas that stretches out forever,
+Dialogue: 0,0:09:35.02,0:09:38.27,Main - Italics,Song,0000,0000,0000,,I want to keep dancing \Nand forget the falsehoods
+Dialogue: 0,0:09:38.27,0:09:42.03,Main - Italics,Song,0000,0000,0000,,The beginning is sakura colored
+Dialogue: 0,0:09:45.48,0:09:48.29,Main,Mekuru,0000,0000,0000,,All right, it looks like we've\N reached the end!
+Dialogue: 0,0:09:48.29,0:09:52.46,Main,Mekuru,0000,0000,0000,,Which of us will take home the prize?!
+Dialogue: 0,0:09:57.59,0:09:58.74,Main,Sign,0000,0000,0000,,{\fad(290,1)\fnArial\shad0\bord0\b1\fs16\c&H78A1A4&\an1\pos(192,52.857)}Winner
+Dialogue: 0,0:09:57.59,0:09:58.74,Main,Sign,0000,0000,0000,,{\fad(250,1)\fnArial Black\fs20\c&HEAEDF0&\3c&H9166D2&\4c&H625982&\an3\pos(476,81.428)}Sakuranamiki Otome!
+Dialogue: 0,0:09:58.74,0:10:01.08,Main,Sign,0000,0000,0000,,{\fnArial\shad0\bord0\b1\c&H5E6B6B&\t(\c&H90AFB9&)\frz1.59\move(116,34,42.4,46,0,2193)}Winner
+Dialogue: 0,0:09:58.74,0:10:01.08,Main,Sign,0000,0000,0000,,{\fnArial Black\fs36\c&HEAEDF0&\3c&H9166D2&\4c&H625982&\frz2.678\move(508,78,433.6,92)}Sakuranamiki Otome!
+Dialogue: 0,0:10:05.15,0:10:07.40,Main,Mekuru,0000,0000,0000,,Looks like none of us did well.
+Dialogue: 0,0:10:07.88,0:10:11.72,Main,Mekuru,0000,0000,0000,,Still, why did you want the restaurant \Ngift certificate so much?
+Dialogue: 0,0:10:14.42,0:10:17.17,Main,Yasumi,0000,0000,0000,,We wanted to use it for you, as a thank-you.
+Dialogue: 0,0:10:17.17,0:10:18.83,Main,Yasumi,0000,0000,0000,,You've done so much for us.
+Dialogue: 0,0:10:18.83,0:10:22.84,Main,Yasumi,0000,0000,0000,,We tried to come up with something \Nthat would make you happy.
+Dialogue: 0,0:10:23.14,0:10:26.81,Main,Yasumi,0000,0000,0000,,Then we thought about maybe going \Nout to eat with Otome-neesan.
+Dialogue: 0,0:10:26.81,0:10:29.89,Main,Chika,0000,0000,0000,,You're a fan of hers, right?
+Dialogue: 0,0:10:29.89,0:10:34.18,Main,Chika,0000,0000,0000,,Getting to dine with her would be \Na pretty unforgettable occasion.
+Dialogue: 0,0:10:34.53,0:10:37.48,Main,Yasumi,0000,0000,0000,,We knew you'd never go\Nif we just invited you ourselves.
+Dialogue: 0,0:10:37.48,0:10:39.70,Main,Yasumi,0000,0000,0000,,So we figured if we announced here
+Dialogue: 0,0:10:39.70,0:10:42.77,Main,Yasumi,0000,0000,0000,,that we'd be using the prize \Nfor a wrap party with all four of us,
+Dialogue: 0,0:10:42.77,0:10:44.21,Main,Yasumi,0000,0000,0000,,you'd have no choice.
+Dialogue: 0,0:10:44.51,0:10:48.95,Main,Yasumi,0000,0000,0000,,Then we could put a bow on the whole thing\Nwhen you reported on your show about it.
+Dialogue: 0,0:10:49.43,0:10:52.58,Main,Mekuru,0000,0000,0000,,In that case, I'm glad\N I stopped you from winning.
+Dialogue: 0,0:10:52.97,0:10:56.27,Main,Mekuru,0000,0000,0000,,I would have hated being \Nstrong-armed into such a farce.
+Dialogue: 0,0:10:56.27,0:10:58.89,Main,Mekuru,0000,0000,0000,,Either way, this outcome was for the best.
+Dialogue: 0,0:10:58.89,0:11:02.29,Main,Mekuru,0000,0000,0000,,The crowd is happiest when \NSaku-chan gets to shine,
+Dialogue: 0,0:11:02.29,0:11:05.40,Main,Mekuru,0000,0000,0000,,and I managed to dodge your \Nlittle plot, so I'm happy.
+Dialogue: 0,0:11:05.40,0:11:08.87,Main,Mekuru,0000,0000,0000,,And since you guys don't have to worry about thanking me, everyone's happy!
+Dialogue: 0,0:11:10.02,0:11:11.22,Main,Otome,0000,0000,0000,,Hey, everyone!
+Dialogue: 0,0:11:11.53,0:11:14.93,Main,Otome,0000,0000,0000,,Let's take a picture for social media.
+Dialogue: 0,0:11:14.93,0:11:17.36,Main,Mekuru,0000,0000,0000,,Sure thing, Sakuranamiki-san!
+Dialogue: 0,0:11:18.63,0:11:19.73,Main,Yasumi,0000,0000,0000,,Great idea.
+Dialogue: 0,0:11:19.73,0:11:20.80,Main,Yasumi,0000,0000,0000,,Let's do it.
+Dialogue: 0,0:11:23.50,0:11:25.78,Main,Otome,0000,0000,0000,,I'll upload this one, then.
+Dialogue: 0,0:11:31.08,0:11:33.88,Main,Sign,0000,0000,0000,,{\an7\fnArial\fs14\frz13.9\shad0\c&H464848&\3c&HDADDDA&\move(142.4,194.8,142.4,137.2,0,2779)}I'll be using the gift certificate for a wrap party with all four of us!\N{\c&HB64B3E&}#otonumathreeshowjointevent
+Dialogue: 0,0:11:34.09,0:11:35.47,Main,Otome,0000,0000,0000,,Let's all go together.
+Dialogue: 0,0:11:35.47,0:11:36.81,Main,Yasumi,0000,0000,0000,,Yay!
+Dialogue: 0,0:11:36.81,0:11:38.06,Main,Yasumi,0000,0000,0000,,Nee-san, you're the best!
+Dialogue: 0,0:11:38.06,0:11:39.78,Main,Yasumi,0000,0000,0000,,I love you!
+Dialogue: 0,0:11:49.77,0:11:52.73,Main,Sign,0000,0000,0000,,{\fnTimes New Roman\b1\fs18\shad0\c&H4084A0&\blur2\3c&H8CF6FD&\t(\fs20)\move(404.686,194.8,414.972,194.229)}Jujuen
+Dialogue: 0,0:11:49.77,0:11:52.73,Main,Sign,0000,0000,0000,,{\fnTimes New Roman\b1\fs16\fay-.15\t(\fs18)\shad0\c&H4084A0&\3c&HE1F9FA&\move(296.8,132.286,295.085,126,0,2942)}Jujuen
+Dialogue: 0,0:11:50.76,0:11:52.72,Main,Mekuru,0000,0000,0000,,I have a reservation under Fujii.
+Dialogue: 0,0:11:52.72,0:11:54.50,Main,Staff,0000,0000,0000,,We've been expecting you.
+Dialogue: 0,0:11:54.50,0:11:55.64,Main,Staff,0000,0000,0000,,This way, please.
+Dialogue: 0,0:11:56.85,0:11:59.99,Main,Yumiko,0000,0000,0000,,I didn't know your real name was Fujii.
+Dialogue: 0,0:11:59.99,0:12:01.61,Main,Yumiko,0000,0000,0000,,That's pretty normal.
+Dialogue: 0,0:12:01.61,0:12:03.02,Main,Mekuru,0000,0000,0000,,Shut up.
+Dialogue: 0,0:12:03.02,0:12:05.12,Main,Mekuru,0000,0000,0000,,I mean, your name is Sato.
+Dialogue: 0,0:12:05.12,0:12:07.96,Main,Yumiko,0000,0000,0000,,So, what's your given name?
+Dialogue: 0,0:12:08.25,0:12:10.58,Main,Mekuru,0000,0000,0000,,Like I'd ever tell you.
+Dialogue: 0,0:12:11.16,0:12:13.83,Main,Yumiko,0000,0000,0000,,Wow. Overdress just a little?
+Dialogue: 0,0:12:14.26,0:12:16.75,Main,Mekuru,0000,0000,0000,,I mean, Saku-chan's coming.
+Dialogue: 0,0:12:16.75,0:12:20.76,Main,Mekuru,0000,0000,0000,,If I'm going to see her, \NI want to look my absolute best.
+Dialogue: 0,0:12:20.76,0:12:23.58,Main,Yumiko,0000,0000,0000,,You realize this isn't a press event, right?
+Dialogue: 0,0:12:23.58,0:12:25.45,Main,Yumiko,0000,0000,0000,,We're here to eat yakiniku.
+Dialogue: 0,0:12:25.45,0:12:29.22,Main,Mekuru,0000,0000,0000,,Says the girl who also looks \Nlike she's dressed for an event.
+Dialogue: 0,0:12:29.66,0:12:33.43,Main,Yumiko,0000,0000,0000,,No, I just came here straight \Nfrom a shoot at the office.
+Dialogue: 0,0:12:35.03,0:12:36.97,Main,Yumiko,0000,0000,0000,,Anyway, let's figure out the seating.
+Dialogue: 0,0:12:37.38,0:12:39.20,Main,Yumiko,0000,0000,0000,,Where do you want to sit?
+Dialogue: 0,0:12:39.20,0:12:40.99,Main,Mekuru,0000,0000,0000,,Good question.
+Dialogue: 0,0:12:40.99,0:12:43.41,Main,Mekuru,0000,0000,0000,,Across from her, so I can see her face?
+Dialogue: 0,0:12:43.91,0:12:47.08,Main,Mekuru,0000,0000,0000,,Or next to her, so we're physically close?
+Dialogue: 0,0:12:47.48,0:12:49.35,Main,Mekuru,0000,0000,0000,,Which is the right answer?
+Dialogue: 0,0:12:49.35,0:12:50.92,Main,Yumiko,0000,0000,0000,,Good question...
+Dialogue: 0,0:12:55.34,0:12:57.24,Main,Chika,0000,0000,0000,,What's going on here?
+Dialogue: 0,0:13:06.14,0:13:09.18,Main,Yumiko,0000,0000,0000,,Mekuru-chan, why don't \Nyou try to relax a bit?
+Dialogue: 0,0:13:09.51,0:13:12.80,Main,Mekuru,0000,0000,0000,,Nobody {\i1}wouldn't{\i0} be nervous before we start!
+Dialogue: 0,0:13:12.80,0:13:15.29,Main,Yumiko,0000,0000,0000,,Before we start?
+Dialogue: 0,0:13:15.29,0:13:18.14,Main,Yumiko,0000,0000,0000,,You sound like a guest at a live show.
+Dialogue: 0,0:13:18.79,0:13:24.45,Main,Chika,0000,0000,0000,,Yubisaki-san, thank you \Nfor coming that one time.
+Dialogue: 0,0:13:24.45,0:13:29.03,Main,Mekuru,0000,0000,0000,,Whatever. It's not like I did anything\Nyou need to thank me for.
+Dialogue: 0,0:13:29.03,0:13:32.40,Main,Mekuru,0000,0000,0000,,I mean, that wasn't Yubisaki Mekuru's \Ndoing, anyway.
+Dialogue: 0,0:13:32.40,0:13:35.37,Main,Yumiko,0000,0000,0000,,So it was Fujii-san's doing?
+Dialogue: 0,0:13:35.37,0:13:36.22,Main,Mekuru,0000,0000,0000,,Right.
+Dialogue: 0,0:13:36.63,0:13:39.38,Main,Mekuru,0000,0000,0000,,I've got a lot of mixed feelings,
+Dialogue: 0,0:13:39.38,0:13:41.08,Main,Mekuru,0000,0000,0000,,but I still want you to continue.
+Dialogue: 0,0:13:41.08,0:13:42.88,Main,Mekuru,0000,0000,0000,,I don't want you to quit.
+Dialogue: 0,0:13:43.46,0:13:50.31,Main,Mekuru,0000,0000,0000,,But as the voice actress Yubisaki Mekuru, \NI still can't forgive you for what you did.
+Dialogue: 0,0:13:50.31,0:13:51.98,Main,Mekuru,0000,0000,0000,,Don't forget that.
+Dialogue: 0,0:13:51.98,0:13:54.90,Main,Mekuru,0000,0000,0000,,Also, I only came today because it's work.
+Dialogue: 0,0:13:54.90,0:13:56.50,Main,Mekuru,0000,0000,0000,,You won't catch me doing it again.
+Dialogue: 0,0:13:56.50,0:13:57.86,Main,Otome,0000,0000,0000,,I'm sorry.
+Dialogue: 0,0:13:58.30,0:13:59.81,Main,Otome,0000,0000,0000,,I'm late.
+Dialogue: 0,0:13:59.81,0:14:01.64,Main,Mekuru,0000,0000,0000,,Thanks for coming!
+Dialogue: 0,0:14:01.64,0:14:04.04,Main - Italics,Yumiko(m),0000,0000,0000,,It's scary how quickly she changes.
+Dialogue: 0,0:14:04.63,0:14:06.55,Main,Otome,0000,0000,0000,,Guess I'm sitting next to Mekuru-chan.
+Dialogue: 0,0:14:07.04,0:14:10.61,Main - Italics,Yumiko(m),0000,0000,0000,,And... she's frozen.
+Dialogue: 0,0:14:10.61,0:14:12.49,Main,All,0000,0000,0000,,Cheers!
+Dialogue: 0,0:14:17.03,0:14:20.06,Main,Otome,0000,0000,0000,,Nothing beats a drink after work.
+Dialogue: 0,0:14:20.06,0:14:22.03,Main,Yumiko,0000,0000,0000,,This apple juice is good, too!
+Dialogue: 0,0:14:22.03,0:14:22.89,Main,Chika,0000,0000,0000,,Yes.
+Dialogue: 0,0:14:23.92,0:14:26.63,Main,Yumiko,0000,0000,0000,,All right, let's get grilling.
+Dialogue: 0,0:14:27.01,0:14:28.51,Main,Yumiko,0000,0000,0000,,I'll start with salted beef tongue.
+Dialogue: 0,0:14:28.51,0:14:31.25,Main,Otome,0000,0000,0000,,Then I'll serve the salad.
+Dialogue: 0,0:14:31.25,0:14:33.50,Main,Mekuru,0000,0000,0000,,Oh, you shouldn't have to do that!
+Dialogue: 0,0:14:33.50,0:14:35.04,Main,Mekuru,0000,0000,0000,,Please, allow me.
+Dialogue: 0,0:14:35.75,0:14:37.96,Main,Otome,0000,0000,0000,,Come on, no need for formality.
+Dialogue: 0,0:14:37.96,0:14:39.90,Main,Otome,0000,0000,0000,,We're coworkers, after all.
+Dialogue: 0,0:14:39.90,0:14:44.94,Main,Otome,0000,0000,0000,,It's actually been bothering me\Nthat you're so formal with me.
+Dialogue: 0,0:14:44.94,0:14:47.08,Main,Mekuru,0000,0000,0000,,I've said it before,
+Dialogue: 0,0:14:47.08,0:14:50.62,Main,Mekuru,0000,0000,0000,,but I find it very hard\N not to be with anyone older than me.
+Dialogue: 0,0:14:50.62,0:14:53.26,Main,Chika,0000,0000,0000,,Sato, let me help.
+Dialogue: 0,0:14:53.26,0:14:55.69,Main,Yumiko,0000,0000,0000,,No, you don't need to do anything.
+Dialogue: 0,0:14:55.69,0:14:57.56,Main,Yumiko,0000,0000,0000,,Just sit there quietly.
+Dialogue: 0,0:14:57.56,0:14:58.19,Main,Chika,0000,0000,0000,,What?
+Dialogue: 0,0:14:58.19,0:15:01.53,Main,Chika,0000,0000,0000,,Do you think you're some \Nsort of grill magistrate?
+Dialogue: 0,0:15:01.53,0:15:03.80,Main,Chika,0000,0000,0000,,We can both do it.
+Dialogue: 0,0:15:03.80,0:15:05.66,Main,Yumiko,0000,0000,0000,,Since it's you,
+Dialogue: 0,0:15:05.66,0:15:09.67,Main,Yumiko,0000,0000,0000,,you'd probably use the same chopsticks \Nfor grabbing the raw meat and for eating.
+Dialogue: 0,0:15:10.72,0:15:12.63,Main,Chika,0000,0000,0000,,What's wrong with that?
+Dialogue: 0,0:15:13.93,0:15:15.35,Main,Yumiko,0000,0000,0000,,You moron.
+Dialogue: 0,0:15:15.80,0:15:18.26,Main,Chika,0000,0000,0000,,Excuse me, what are you talking about?
+Dialogue: 0,0:15:18.26,0:15:19.96,Main,Chika,0000,0000,0000,,Is that some kind of rule or something?!
+Dialogue: 0,0:15:19.96,0:15:21.49,Main,Chika,0000,0000,0000,,An unspoken agreement?
+Dialogue: 0,0:15:21.49,0:15:24.27,Main,Chika,0000,0000,0000,,You always try to assert \Nyour superiority like this!
+Dialogue: 0,0:15:24.27,0:15:25.64,Main,Otome,0000,0000,0000,,Yuhi-chan,
+Dialogue: 0,0:15:25.64,0:15:28.78,Main,Otome,0000,0000,0000,,Yasumi-chan is really good at grilling meat,
+Dialogue: 0,0:15:28.78,0:15:30.99,Main,Otome,0000,0000,0000,,so it might be best to just let her do it.
+Dialogue: 0,0:15:30.99,0:15:32.50,Main,Chika,0000,0000,0000,,All right, then.
+Dialogue: 0,0:15:33.54,0:15:36.98,Main - Italics,Yasumi(m),0000,0000,0000,,She looks like she wants \Nto take that home and enshrine it as
+Dialogue: 0,0:15:36.98,0:15:39.06,Main - Italics,Yasumi(m),0000,0000,0000,,"the salad Sakuranamiki Otome served me."
+Dialogue: 0,0:15:40.18,0:15:41.58,Main,Yumiko,0000,0000,0000,,Those look done.
+Dialogue: 0,0:15:41.58,0:15:43.07,Main,Yumiko,0000,0000,0000,,Go ahead and take them.
+Dialogue: 0,0:15:43.07,0:15:44.71,Main,All,0000,0000,0000,,Let's eat!
+Dialogue: 0,0:15:47.49,0:15:48.96,Main,Otome,0000,0000,0000,,That's so good!
+Dialogue: 0,0:15:48.96,0:15:49.70,Main,Mekuru,0000,0000,0000,,It is!
+Dialogue: 0,0:15:51.94,0:15:54.42,Main,Yasumi,0000,0000,0000,,Okay! I'm going to keep grilling!
+Dialogue: 0,0:15:57.08,0:16:01.51,Main - Italics,Yumiko(m),0000,0000,0000,,I'd like to take my mom \Nto a place like this sometime.
+Dialogue: 0,0:16:02.31,0:16:05.88,Main - Italics,Yumiko(m),0000,0000,0000,,There was something I wanted to discuss \Nwith Nee-san and Mekuru-chan,
+Dialogue: 0,0:16:05.88,0:16:07.59,Main - Italics,Yumiko(m),0000,0000,0000,,but I don't think it'll happen today.
+Dialogue: 0,0:16:09.35,0:16:10.40,Main,Yumiko,0000,0000,0000,,Mekuru-chan?!
+Dialogue: 0,0:16:10.73,0:16:13.13,Main,Mekuru,0000,0000,0000,,Oh, Utatane.
+Dialogue: 0,0:16:13.13,0:16:14.43,Main,Yasumi,0000,0000,0000,,Are you all right?
+Dialogue: 0,0:16:14.43,0:16:15.53,Main,Yasumi,0000,0000,0000,,Did you drink too much?
+Dialogue: 0,0:16:15.53,0:16:16.47,Main,Yasumi,0000,0000,0000,,Do you feel ill?
+Dialogue: 0,0:16:16.47,0:16:17.96,Main,Mekuru,0000,0000,0000,,I'm fine!
+Dialogue: 0,0:16:17.96,0:16:19.40,Main,Mekuru,0000,0000,0000,,If anything, I can't get drunk.
+Dialogue: 0,0:16:19.40,0:16:20.09,Main,Yasumi,0000,0000,0000,,What?
+Dialogue: 0,0:16:20.46,0:16:22.35,Main,Mekuru,0000,0000,0000,,Saku-chan is close!
+Dialogue: 0,0:16:22.67,0:16:24.75,Main,Mekuru,0000,0000,0000,,She's so close to me!
+Dialogue: 0,0:16:24.75,0:16:27.45,Main,Mekuru,0000,0000,0000,,How can she be so adorable?!
+Dialogue: 0,0:16:27.45,0:16:30.03,Main,Mekuru,0000,0000,0000,,My all-out love is growing!
+Dialogue: 0,0:16:30.03,0:16:33.75,Main,Mekuru,0000,0000,0000,,Please don't let me get even more obsessed!
+Dialogue: 0,0:16:33.75,0:16:35.11,Main,Yasumi,0000,0000,0000,,Hang on.
+Dialogue: 0,0:16:35.11,0:16:37.59,Main,Yasumi,0000,0000,0000,,Can you please stop gushing to me?
+Dialogue: 0,0:16:37.59,0:16:40.14,Main,Mekuru,0000,0000,0000,,I'm so happy it hurts.
+Dialogue: 0,0:16:40.14,0:16:42.33,Main,Mekuru,0000,0000,0000,,I could just die today...
+Dialogue: 0,0:16:42.33,0:16:46.37,Main,Mekuru,0000,0000,0000,,I'd do anything to have this beautiful \Ndream just continue for eternity!
+Dialogue: 0,0:16:46.37,0:16:47.49,Main,Yasumi,0000,0000,0000,,It's that good?
+Dialogue: 0,0:16:48.78,0:16:49.75,Main,Mekuru,0000,0000,0000,,Ow!
+Dialogue: 0,0:16:49.75,0:16:51.67,Main,Yumiko,0000,0000,0000,,A-Are you okay?
+Dialogue: 0,0:16:51.67,0:16:52.60,Main,Mekuru,0000,0000,0000,,Oh, no.
+Dialogue: 0,0:16:52.60,0:16:53.78,Main,Mekuru,0000,0000,0000,,I guess I am drunk.
+Dialogue: 0,0:16:54.16,0:16:56.48,Main,Mekuru,0000,0000,0000,,Just stay away from me.
+Dialogue: 0,0:16:56.48,0:16:58.86,Main,Mekuru,0000,0000,0000,,If I start getting conscious of you as well,
+Dialogue: 0,0:16:58.86,0:17:02.07,Main,Mekuru,0000,0000,0000,,I'm really going to lose it.
+Dialogue: 0,0:17:02.47,0:17:05.05,Main - Italics,Yasumi(m),0000,0000,0000,,Too late for that.
+Dialogue: 0,0:17:05.38,0:17:07.31,Main,Mekuru,0000,0000,0000,,I'll go back now.
+Dialogue: 0,0:17:09.02,0:17:13.32,Main,Yasumi,0000,0000,0000,,Pretty amazing that she can keep \Nall that in in front of Nee-san.
+Dialogue: 0,0:17:14.72,0:17:18.14,Main,Chika,0000,0000,0000,,I'm sorry, but I have work in the morning,
+Dialogue: 0,0:17:18.53,0:17:19.89,Main,Chika,0000,0000,0000,,so I should go now.
+Dialogue: 0,0:17:19.89,0:17:22.63,Main,Chika,0000,0000,0000,,Thank you so much for the food,\N Sakuranamiki-san.
+Dialogue: 0,0:17:22.63,0:17:24.88,Main,Chika,0000,0000,0000,,The meat was truly delicious.
+Dialogue: 0,0:17:24.88,0:17:26.42,Main,Otome,0000,0000,0000,,Thanks for coming!
+Dialogue: 0,0:17:26.42,0:17:29.91,Main,Otome,0000,0000,0000,,I'm really glad we got \Nto have dinner together.
+Dialogue: 0,0:17:29.91,0:17:30.95,Main,Mekuru,0000,0000,0000,,See ya.
+Dialogue: 0,0:17:30.95,0:17:32.94,Main,Chika,0000,0000,0000,,I'll be off, then.
+Dialogue: 0,0:17:35.68,0:17:37.82,Main,Otome,0000,0000,0000,,Should we order some dessert?
+Dialogue: 0,0:17:38.33,0:17:41.66,Main,Yasumi,0000,0000,0000,,Hey, could I talk to the two of you\N about something?
+Dialogue: 0,0:17:42.99,0:17:47.12,Main,Yasumi,0000,0000,0000,,What do you do when you \Nfeel blocked, acting-wise?
+Dialogue: 0,0:17:47.77,0:17:49.00,Main,Mekuru,0000,0000,0000,,Is this about {\i1}Phantom{\i0}?
+Dialogue: 0,0:17:50.03,0:17:52.43,Main,Yasumi,0000,0000,0000,,It's a really tough project.
+Dialogue: 0,0:17:52.74,0:17:55.47,Main,Yasumi,0000,0000,0000,,I mean, I've improved a ton \Nsince we started.
+Dialogue: 0,0:17:55.47,0:17:58.50,Main,Yasumi,0000,0000,0000,,I've even been getting some praise \Nfrom the staff and other actors.
+Dialogue: 0,0:17:58.98,0:18:02.35,Main,Yasumi,0000,0000,0000,,But it still feels like I'm \Njust barely good enough.
+Dialogue: 0,0:18:02.35,0:18:04.76,Main,Yasumi,0000,0000,0000,,I haven't yet hit the level they want.
+Dialogue: 0,0:18:05.13,0:18:07.33,Main,Yasumi,0000,0000,0000,,The sound director told me outright
+Dialogue: 0,0:18:07.33,0:18:10.77,Main,Yasumi,0000,0000,0000,,that I need to kick it up a notch.
+Dialogue: 0,0:18:10.77,0:18:13.30,Main,Yasumi,0000,0000,0000,,But the wall is so high...
+Dialogue: 0,0:18:13.30,0:18:17.98,Main,Yasumi,0000,0000,0000,,I'm trying to figure out what I have to do\Nto get over it and nail my acting.
+Dialogue: 0,0:18:18.31,0:18:21.12,Main,Yasumi,0000,0000,0000,,I feel like I'm already \Ndoing everything I can.
+Dialogue: 0,0:18:21.47,0:18:23.40,Main,Yasumi,0000,0000,0000,,I'm practicing and studying,
+Dialogue: 0,0:18:24.63,0:18:27.08,Main,Yasumi,0000,0000,0000,,and that's not all...
+Dialogue: 0,0:18:27.47,0:18:28.86,Main,Yasumi,0000,0000,0000,,Ah, I'm sorry.
+Dialogue: 0,0:18:29.35,0:18:33.30,Main,Yasumi,0000,0000,0000,,Um, I was just wondering if the \Ntwo of you had any advice.
+Dialogue: 0,0:18:35.24,0:18:37.69,Main,Otome,0000,0000,0000,,Well, to start...
+Dialogue: 0,0:18:37.69,0:18:38.97,Main,Otome,0000,0000,0000,,O-Oh, wait.
+Dialogue: 0,0:18:38.97,0:18:40.72,Main,Otome,0000,0000,0000,,That probably isn't it.
+Dialogue: 0,0:18:40.72,0:18:42.06,Main,Yasumi,0000,0000,0000,,I don't mind!
+Dialogue: 0,0:18:42.06,0:18:44.68,Main,Yasumi,0000,0000,0000,,If you have any ideas, I'd like to hear them.
+Dialogue: 0,0:18:45.63,0:18:48.56,Main,Otome,0000,0000,0000,,Well, if you insist, I'll tell you.
+Dialogue: 0,0:18:48.56,0:18:51.57,Main,Otome,0000,0000,0000,,I don't think you were prepared enough.
+Dialogue: 0,0:18:51.57,0:18:53.14,Main,Yasumi,0000,0000,0000,,Prepared enough?
+Dialogue: 0,0:18:53.14,0:18:58.27,Main,Yasumi,0000,0000,0000,,Well, I guess there wasn't much time\Nbetween the audition and the recording.
+Dialogue: 0,0:18:58.27,0:18:59.63,Main,Otome,0000,0000,0000,,That's not what I mean.
+Dialogue: 0,0:18:59.63,0:19:01.54,Main,Otome,0000,0000,0000,,I'm talking about knowing what to expect.
+Dialogue: 0,0:19:01.54,0:19:05.46,Main,Otome,0000,0000,0000,,We never know what kind of \Njobs we might be called to do.
+Dialogue: 0,0:19:05.46,0:19:07.80,Main,Otome,0000,0000,0000,,But it behooves you to know
+Dialogue: 0,0:19:07.80,0:19:10.42,Main,Otome,0000,0000,0000,,the typical ways those jobs might play out.
+Dialogue: 0,0:19:10.42,0:19:12.43,Main,Otome,0000,0000,0000,,That was a blind spot for you.
+Dialogue: 0,0:19:13.32,0:19:16.89,Main,Mekuru,0000,0000,0000,,As for me, I'm envious you have \Nthat kind of problem.
+Dialogue: 0,0:19:16.89,0:19:19.68,Main,Mekuru,0000,0000,0000,,I hardly ever get major character roles.
+Dialogue: 0,0:19:19.68,0:19:23.55,Main,Mekuru,0000,0000,0000,,But there's one thing I {\i1}can{\i0} say.
+Dialogue: 0,0:19:23.55,0:19:27.90,Main,Mekuru,0000,0000,0000,,You did your best acting in {\i1}Plastic Girls{\i0}.
+Dialogue: 0,0:19:27.90,0:19:28.96,Main,Yasumi,0000,0000,0000,,Really?
+Dialogue: 0,0:19:28.96,0:19:31.40,Main,Yasumi,0000,0000,0000,,Even though I sucked since it was my debut?
+Dialogue: 0,0:19:31.40,0:19:34.85,Main,Mekuru,0000,0000,0000,,I still think that was your best work.
+Dialogue: 0,0:19:34.85,0:19:36.77,Main,Mekuru,0000,0000,0000,,Something about it resonated with me.
+Dialogue: 0,0:19:37.88,0:19:41.04,Main,Mekuru,0000,0000,0000,,Anyway, isn't Yugure there with you?
+Dialogue: 0,0:19:41.34,0:19:43.56,Main,Mekuru,0000,0000,0000,,Have you asked her opinion?
+Dialogue: 0,0:19:43.56,0:19:45.73,Main,Mekuru,0000,0000,0000,,I feel like that would \Nbe the best thing to do.
+Dialogue: 0,0:19:46.09,0:19:47.55,Main,Mekuru,0000,0000,0000,,I checked the cast,
+Dialogue: 0,0:19:47.55,0:19:50.29,Main,Mekuru,0000,0000,0000,,and you two are probably the closest, no?
+Dialogue: 0,0:19:50.29,0:19:53.20,Main,Mekuru,0000,0000,0000,,You have a similar amount of experience,\Nand you're the same age.
+Dialogue: 0,0:19:53.20,0:19:55.37,Main,Mekuru,0000,0000,0000,,You've worked together and have a radio show.
+Dialogue: 0,0:19:55.93,0:19:59.68,Main,Mekuru,0000,0000,0000,,If you ask someone like her \Nhow she sees your acting
+Dialogue: 0,0:19:59.68,0:20:01.39,Main,Mekuru,0000,0000,0000,,or what it's missing,
+Dialogue: 0,0:20:01.39,0:20:03.22,Main,Mekuru,0000,0000,0000,,just like you asked us,
+Dialogue: 0,0:20:03.22,0:20:05.86,Main,Mekuru,0000,0000,0000,,I'm sure she'll tell you\N how she feels in the studio.
+Dialogue: 0,0:20:05.86,0:20:07.71,Main,Mekuru,0000,0000,0000,,I bet it would be really helpful.
+Dialogue: 0,0:20:10.47,0:20:11.95,Main,Otome,0000,0000,0000,,I'm just guessing,
+Dialogue: 0,0:20:11.95,0:20:16.36,Main,Otome,0000,0000,0000,,but for Yasumi-chan, \NI think she sees Yuhi-chan as, hmm...
+Dialogue: 0,0:20:16.36,0:20:19.94,Main,Otome,0000,0000,0000,,someone she doesn't want \Nto lose to, like a rival.
+Dialogue: 0,0:20:20.26,0:20:26.22,Main,Otome,0000,0000,0000,,Asking your competition for advice \Nmust be really hard.
+Dialogue: 0,0:20:26.22,0:20:28.31,Main,Mekuru,0000,0000,0000,,Is that so?
+Dialogue: 0,0:20:28.69,0:20:30.36,Main,Otome,0000,0000,0000,,It really is.
+Dialogue: 0,0:20:30.36,0:20:33.21,Main,Yasumi,0000,0000,0000,,No, it's not like that!
+Dialogue: 0,0:20:33.21,0:20:37.46,Main,Yasumi,0000,0000,0000,,I guess I just don't really like \Nthe idea of her giving me notes.
+Dialogue: 0,0:20:37.46,0:20:41.64,Main,Yasumi,0000,0000,0000,,I don't know what you mean about \Nnot wanting to lose to my rival...
+Dialogue: 0,0:20:41.99,0:20:44.02,Main,Yasumi,0000,0000,0000,,Mekuru-chan, do you have anyone like that?
+Dialogue: 0,0:20:44.02,0:20:47.01,Main,Yasumi,0000,0000,0000,,Someone you desperately want to beat?
+Dialogue: 0,0:20:47.01,0:20:50.02,Main,Mekuru,0000,0000,0000,,I guess this is one of my bad traits,
+Dialogue: 0,0:20:50.02,0:20:52.52,Main,Mekuru,0000,0000,0000,,but I've never felt that way \Nabout anyone so far.
+Dialogue: 0,0:20:52.52,0:20:56.66,Main,Mekuru,0000,0000,0000,,I just can't bring myself to think that \NI deserve a role more than anyone else.
+Dialogue: 0,0:20:57.01,0:21:00.68,Main,Mekuru,0000,0000,0000,,Sakuranamiki-san,\N do you feel that way about anyone?
+Dialogue: 0,0:21:00.68,0:21:02.58,Main,Mekuru,0000,0000,0000,,I'd love to hear if you do.
+Dialogue: 0,0:21:02.58,0:21:04.18,Main,Otome,0000,0000,0000,,I did.
+Dialogue: 0,0:21:04.18,0:21:06.93,Main,Otome,0000,0000,0000,,Around the time I debuted, \Nthings were really heated.
+Dialogue: 0,0:21:06.93,0:21:09.53,Main,Otome,0000,0000,0000,,Even though I knew going to her\Nwould have helped me,
+Dialogue: 0,0:21:09.53,0:21:11.41,Main,Otome,0000,0000,0000,,even though she was better than me...
+Dialogue: 0,0:21:11.41,0:21:15.09,Main,Otome,0000,0000,0000,,Actually, maybe that was exactly the reason.
+Dialogue: 0,0:21:15.09,0:21:16.97,Main,Otome,0000,0000,0000,,I couldn't bring myself to do it.
+Dialogue: 0,0:21:16.97,0:21:19.39,Main,Mekuru,0000,0000,0000,,May I ask who she was?
+Dialogue: 0,0:21:20.46,0:21:21.71,Main,Otome,0000,0000,0000,,It's a secret.
+Dialogue: 0,0:21:21.71,0:21:24.60,Main,Otome,0000,0000,0000,,Having someone on your mind is important.
+Dialogue: 0,0:21:24.60,0:21:28.26,Main,Otome,0000,0000,0000,,I know plenty well that being determined \Nnot to lose can become a strength.
+Dialogue: 0,0:21:28.70,0:21:31.95,Main,Otome,0000,0000,0000,,But I understand what you're \Nsaying, too, Mekuru-chan.
+Dialogue: 0,0:21:32.54,0:21:37.05,Main,Otome,0000,0000,0000,,Being focused on someone else means\N you're paying close attention to each other.
+Dialogue: 0,0:21:37.32,0:21:39.66,Main,Otome,0000,0000,0000,,They might understand you better than anyone.
+Dialogue: 0,0:21:39.66,0:21:43.25,Main,Otome,0000,0000,0000,,Even though I couldn't bring myself \Nto do it, Yasumi-chan,
+Dialogue: 0,0:21:43.25,0:21:47.69,Main,Otome,0000,0000,0000,,maybe you should think about it when \Nyou really feel like there's no way out.
+Dialogue: 0,0:21:48.74,0:21:50.24,Main,Yasumi,0000,0000,0000,,Good work, everyone.
+Dialogue: 0,0:21:50.80,0:21:52.28,Main,Sugishita,0000,0000,0000,,Ah, Utatane-san.
+Dialogue: 0,0:21:52.67,0:21:53.81,Main,Yasumi,0000,0000,0000,,Yes?
+Dialogue: 0,0:21:53.81,0:21:57.73,Main,Sugishita,0000,0000,0000,,This will be a very important \Nepisode for {\i1}Phantom{\i0}.
+Dialogue: 0,0:21:57.73,0:22:00.53,Main,Sugishita,0000,0000,0000,,I have faith that you'll put \Nall your soul into your acting.
+Dialogue: 0,0:23:34.97,0:23:39.97,Main,Sign,0000,0000,0000,,{\an3\fnArial Black\fs16\bord1\c&HFAFBF7&\3c&H232526&\pos(606,315.143)\4c&H232526&}#11 Yuhi and Yasumi Post-Recording and
+Dialogue: 0,0:23:36.56,0:23:38.92,Main,both,0000,0000,0000,,{\an8}"Yuhi and Yasumi Post-Recording and"!
+
+ 
